@@ -1,4 +1,9 @@
-![Nodalfold](https://raw.githubusercontent.com/nodalfold/.github/main/assets/header.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nodalfold/.github/main/assets/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/nodalfold/.github/main/assets/logo-light.svg" alt="Nodalfold" width="276">
+  </picture>
+</p>
 
 # Technology for looking further
 

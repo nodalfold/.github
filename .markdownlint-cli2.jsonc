@@ -11,9 +11,11 @@
     "MD029": false,
     // GitHub alerts placed one after another are separate quotes.
     "MD028": false,
+    // Only the tags the centered README logo needs.
+    "MD033": { "allowed_elements": ["p", "picture", "source", "img"] },
     // Short bold labels, such as "Legend", are not headings.
     "MD036": false,
-    // READMEs start with the header image, and CLAUDE.md with an import.
+    // READMEs start with the logo, and CLAUDE.md with an import.
     "MD041": false
   },
   "globs": ["**/*.md"],
