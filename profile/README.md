@@ -48,8 +48,4 @@ Nodalfold is building a space for projects that connect technology, media and kn
 
 If you are interested in that intersection, this is a good place to begin.
 
-<div align="center">
-
 **Explore · build · understand · explore again**
-
-</div>

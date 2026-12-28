@@ -1,0 +1,31 @@
+{
+  "config": {
+    "default": true,
+    // Prose is wrapped by the editor, not by hard line breaks.
+    "MD013": false,
+    // Changelogs repeat "Added" and "Changed" under each version.
+    "MD024": { "siblings_only": true },
+    // Front matter may have a `title:`, which MD025 would read as an H1.
+    "MD025": { "front_matter_title": "" },
+    // Numbered steps continue after a code block.
+    "MD029": false,
+    // GitHub alerts placed one after another are separate quotes.
+    "MD028": false,
+    // Short bold labels, such as "Legend", are not headings.
+    "MD036": false,
+    // READMEs start with the header image, and CLAUDE.md with an import.
+    "MD041": false
+  },
+  "globs": ["**/*.md"],
+  "ignores": [
+    "**/node_modules",
+    ".next",
+    "dist",
+    "storybook-static",
+    "TODO.md",
+    "test-results",
+    "playwright-report",
+    ".reanimate",
+    ".claude"
+  ]
+}
