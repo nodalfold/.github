@@ -1,18 +1,10 @@
-# Nodalfold
+![Nodalfold](https://raw.githubusercontent.com/nodalfold/.github/main/assets/header.svg)
 
-<div align="center">
+# Technology for looking further
 
-### Technology for looking further
+**Media · artificial intelligence · research · automation**
 
-Media · artificial intelligence · research · automation
-
-<br />
-
-> We build our own tools to explore how information is created, understood and set in motion.
-
-</div>
-
----
+We build our own tools to explore how information is created, understood and set in motion.
 
 ## Where we begin
 
@@ -39,27 +31,16 @@ We do not build technology for its own sake. We prefer to build the missing piec
 
 ## Our projects
 
-This is where we collect the projects we build at Nodalfold: experiments, tools and systems that explore new ways to work with information, media and intelligence.
+| Project | What it is |
+| --- | --- |
+| **Coretypo** | A web app for creating your own typeface, from the first stroke to the finished font. |
+| **Digital Outlet Components** | The React component library behind our digital media products, with shared design tokens. |
+| **Commit Curation** | A library and command-line tool that checks every Git commit against the policy of its repository. |
+| **Nodalfold Skills** | Shared instructions that help AI agents work to our standards in every project. |
+| **Nodalfold Docs** | Our internal reference: guides, product documents and ways of working. |
+| **Nodalfold Ops Console** | A private starting point for the team's internal tools. |
 
-### [`commit-curation`](https://github.com/nodalfold/commit-curation)
-
-A TypeScript library and CLI for applying configurable policies to Git commits. It helps repositories maintain a shared language, manageable changes and verifiable rules locally or in CI.
-
-Learn more:
-
-- [README.md](https://github.com/nodalfold/commit-curation/blob/main/README.md) — overview and getting started.
-- [INSTRUCTIONS.md](https://github.com/nodalfold/commit-curation/blob/main/INSTRUCTIONS.md) — complete installation, configuration and usage guide.
-- [CHEATSHEET.md](https://github.com/nodalfold/commit-curation/blob/main/CHEATSHEET.md) — quick reference for commands and profiles.
-
-### [`digital-outlet-components`](https://github.com/nodalfold/digital-outlet-components)
-
-A React component library for digital media products, built with TypeScript, Tailwind CSS and Storybook. It provides reusable interface primitives, shared design tokens and a documented foundation for building consistent editorial experiences.
-
-Learn more:
-
-- [README.md](https://github.com/nodalfold/digital-outlet-components/blob/main/README.md) — overview and getting started.
-- [INSTRUCTIONS.md](https://github.com/nodalfold/digital-outlet-components/blob/main/INSTRUCTIONS.md) — installation, development workflow and contribution guidance.
-- [CHEATSHEET.md](https://github.com/nodalfold/digital-outlet-components/blob/main/CHEATSHEET.md) — quick reference for development and repository commands.
+These projects are private for now.
 
 ## Still mapping what comes next
 
