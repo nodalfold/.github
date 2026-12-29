@@ -40,7 +40,7 @@ We do not build technology for its own sake. We prefer to build the missing piec
 | --- | --- |
 | **Coretypo** | A web app for creating your own typeface, from the first stroke to the finished font. |
 | **Digital Outlet Components** | The React component library behind our digital media products, with shared design tokens. |
-| **Commit Curation** | A library and command-line tool that checks every Git commit against the policy of its repository. |
+| **Hooks Curation** | Git hooks that check every commit against the policy of its repository, and verify the code before every push. |
 | **Nodalfold Skills** | Shared instructions that help AI agents work to our standards in every project. |
 | **Nodalfold Docs** | Our internal reference: guides, product documents and ways of working. |
 | **Nodalfold Ops Console** | A private starting point for the team's internal tools. |
